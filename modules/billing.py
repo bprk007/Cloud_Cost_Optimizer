@@ -2,11 +2,6 @@ import json
 from .llmclient import call_llm
 
 
-# Validation removed per request: we now persist LLM output as-is.
-
-
-
-
 def generate_mock_billing(profile_path: str, output_path: str, provider: str = "General Cloud"):
     """
     Generates synthetic billing data based on the project profile.
@@ -53,7 +48,7 @@ def generate_mock_billing(profile_path: str, output_path: str, provider: str = "
         # Parse the JSON string
         data = json.loads(response_content)
 
-        # Save LLM-produced data to output without schema validation
+        # Save LLM-produced data to outputfile
         with open(output_path, 'w') as f:
             json.dump(data, f, indent=2)
 

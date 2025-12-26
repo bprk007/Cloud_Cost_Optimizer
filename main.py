@@ -74,7 +74,7 @@ def run_analysis():
         print("Billing generation failed.")
         return False
 
-    # Step 3: Analyze
+    # Step 3: Analyze and generate report
     if not analyze_costs(PROFILE_FILE, BILLING_FILE, REPORT_FILE):
         print("Analysis failed.")
         return False
