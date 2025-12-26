@@ -1,152 +1,54 @@
 {
   "project_name": "Food Delivery App",
   "analysis": {
-    "total_monthly_cost": 43250.0,
+    "total_monthly_cost": 39500.0,
     "budget": 50000.0,
-    "budget_variance": 2490.0,
+    "budget_variance": 10500.0,
     "service_costs": {
-      "Compute Engine": 15000.0,
-      "Cloud Storage": 1750.0,
-      "Cloud SQL": 8000.0,
-      "Cloud Load Balancing": 3500.0,
-      "Cloud Logging": 2250.0,
-      "Cloud Monitoring": 1125.0,
-      "Cloud Firestore": 6250.0,
-      "Cloud Functions": 2500.0,
-      "Cloud Pub/Sub": 1500.0
+      "Compute": 30000.0,
+      "Database": 5400.0,
+      "Storage": 4322.5,
+      "Networking": 3500.0,
+      "Monitoring": 450.0,
+      "Analytics": 2100.0
     },
     "high_cost_services": {
-      "Compute Engine": 15000.0,
-      "Cloud SQL": 8000.0,
-      "Cloud Firestore": 6250.0
+      "Compute": 30000.0,
+      "Database": 5400.0
     },
-    "is_over_budget": false
+    "is_over_budget": true
   },
   "recommendations": [
     {
-      "title": "Optimize Compute Engine instances",
-      "service": "Compute Engine",
-      "current_cost": 15000.0,
-      "potential_savings": 3000.0,
-      "recommendation_type": "cost reduction",
-      "description": "Right-size Compute Engine instances to reduce costs",
+      "title": "Optimize Compute Resources",
+      "service": "Compute",
+      "current_cost": 30000.0,
+      "potential_savings": 15000.0,
+      "recommendation_type": "AWS",
+      "description": "Downsize virtual machines to reduce costs.",
       "implementation_effort": "medium",
       "risk_level": "low",
       "steps": [
-        "Identify underutilized instances",
-        "Right-size instances to match workload",
+        "Identify underutilized virtual machines",
+        "Downsize virtual machines to smaller sizes",
         "Monitor and adjust as needed"
       ],
       "cloud_providers": [
-        "GCP"
+        "AWS"
       ]
     },
     {
-      "title": "Migrate to free-tier Cloud Firestore",
-      "service": "Cloud Firestore",
-      "current_cost": 6250.0,
-      "potential_savings": 6250.0,
-      "recommendation_type": "cost reduction",
-      "description": "Migrate to free-tier Cloud Firestore to eliminate costs",
+      "title": "Migrate Database to Azure",
+      "service": "Database",
+      "current_cost": 5400.0,
+      "potential_savings": 2700.0,
+      "recommendation_type": "Azure",
+      "description": "Migrate PostgreSQL database to Azure Database for PostgreSQL.",
       "implementation_effort": "high",
       "risk_level": "medium",
       "steps": [
-        "Assess current Firestore usage",
-        "Migrate to free-tier Firestore",
-        "Monitor and adjust as needed"
-      ],
-      "cloud_providers": [
-        "GCP"
-      ]
-    },
-    {
-      "title": "Use open-source PostgreSQL",
-      "service": "database",
-      "current_cost": 8000.0,
-      "potential_savings": 8000.0,
-      "recommendation_type": "cost reduction",
-      "description": "Replace Cloud SQL with open-source PostgreSQL",
-      "implementation_effort": "high",
-      "risk_level": "medium",
-      "steps": [
-        "Assess current database usage",
-        "Migrate to open-source PostgreSQL",
-        "Monitor and adjust as needed"
-      ],
-      "cloud_providers": [
-        "AWS",
-        "Azure",
-        "GCP"
-      ]
-    },
-    {
-      "title": "Optimize Cloud Storage usage",
-      "service": "Cloud Storage",
-      "current_cost": 1750.0,
-      "potential_savings": 1000.0,
-      "recommendation_type": "cost reduction",
-      "description": "Optimize Cloud Storage usage to reduce costs",
-      "implementation_effort": "low",
-      "risk_level": "low",
-      "steps": [
-        "Identify underutilized storage",
-        "Optimize storage usage",
-        "Monitor and adjust as needed"
-      ],
-      "cloud_providers": [
-        "GCP"
-      ]
-    },
-    {
-      "title": "Use open-source monitoring tools",
-      "service": "monitoring",
-      "current_cost": 1125.0,
-      "potential_savings": 1125.0,
-      "recommendation_type": "cost reduction",
-      "description": "Replace Cloud Monitoring with open-source monitoring tools",
-      "implementation_effort": "high",
-      "risk_level": "medium",
-      "steps": [
-        "Assess current monitoring usage",
-        "Migrate to open-source monitoring tools",
-        "Monitor and adjust as needed"
-      ],
-      "cloud_providers": [
-        "AWS",
-        "Azure",
-        "GCP"
-      ]
-    },
-    {
-      "title": "Optimize Cloud Functions usage",
-      "service": "Cloud Functions",
-      "current_cost": 2500.0,
-      "potential_savings": 1500.0,
-      "recommendation_type": "cost reduction",
-      "description": "Optimize Cloud Functions usage to reduce costs",
-      "implementation_effort": "medium",
-      "risk_level": "low",
-      "steps": [
-        "Identify underutilized functions",
-        "Optimize function usage",
-        "Monitor and adjust as needed"
-      ],
-      "cloud_providers": [
-        "GCP"
-      ]
-    },
-    {
-      "title": "Use Azure Functions",
-      "service": "Cloud Functions",
-      "current_cost": 2500.0,
-      "potential_savings": 1000.0,
-      "recommendation_type": "cost reduction",
-      "description": "Migrate to Azure Functions to reduce costs",
-      "implementation_effort": "high",
-      "risk_level": "medium",
-      "steps": [
-        "Assess current function usage",
-        "Migrate to Azure Functions",
+        "Assess database requirements",
+        "Migrate database to Azure",
         "Monitor and adjust as needed"
       ],
       "cloud_providers": [
@@ -154,28 +56,76 @@
       ]
     },
     {
-      "title": "Optimize Cloud Pub/Sub usage",
-      "service": "Cloud Pub/Sub",
-      "current_cost": 1500.0,
-      "potential_savings": 500.0,
-      "recommendation_type": "cost reduction",
-      "description": "Optimize Cloud Pub/Sub usage to reduce costs",
+      "title": "Use GCP Storage for Hot Data",
+      "service": "Storage",
+      "current_cost": 1600.0,
+      "potential_savings": 800.0,
+      "recommendation_type": "GCP",
+      "description": "Use GCP Storage for hot data to reduce costs.",
       "implementation_effort": "low",
       "risk_level": "low",
       "steps": [
-        "Identify underutilized Pub/Sub",
-        "Optimize Pub/Sub usage",
+        "Identify hot data",
+        "Migrate hot data to GCP Storage",
         "Monitor and adjust as needed"
       ],
       "cloud_providers": [
         "GCP"
       ]
+    },
+    {
+      "title": "Implement Load Balancer with Free Tier",
+      "service": "Networking",
+      "current_cost": 3500.0,
+      "potential_savings": 1750.0,
+      "recommendation_type": "Free Tier",
+      "description": "Implement load balancer with free tier to reduce costs.",
+      "implementation_effort": "low",
+      "risk_level": "low",
+      "steps": [
+        "Assess load balancer requirements",
+        "Implement load balancer with free tier",
+        "Monitor and adjust as needed"
+      ],
+      "cloud_providers": []
+    },
+    {
+      "title": "Use Prometheus for Monitoring",
+      "service": "Monitoring",
+      "current_cost": 450.0,
+      "potential_savings": 225.0,
+      "recommendation_type": "Open Source",
+      "description": "Use Prometheus for monitoring to reduce costs.",
+      "implementation_effort": "medium",
+      "risk_level": "medium",
+      "steps": [
+        "Assess monitoring requirements",
+        "Implement Prometheus",
+        "Monitor and adjust as needed"
+      ],
+      "cloud_providers": []
+    },
+    {
+      "title": "Use Apache Cassandra for Analytics",
+      "service": "Analytics",
+      "current_cost": 2100.0,
+      "potential_savings": 1050.0,
+      "recommendation_type": "Open Source",
+      "description": "Use Apache Cassandra for analytics to reduce costs.",
+      "implementation_effort": "high",
+      "risk_level": "medium",
+      "steps": [
+        "Assess analytics requirements",
+        "Implement Apache Cassandra",
+        "Monitor and adjust as needed"
+      ],
+      "cloud_providers": []
     }
   ],
   "summary": {
-    "total_potential_savings": 24375.0,
-    "savings_percentage": 48.75,
-    "recommendations_count": 8,
-    "high_impact_recommendations": 3
+    "total_potential_savings": 30500.0,
+    "savings_percentage": 61.0,
+    "recommendations_count": 6,
+    "high_impact_recommendations": 2
   }
 }

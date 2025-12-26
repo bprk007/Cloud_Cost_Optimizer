@@ -75,46 +75,29 @@ def extract_project_profile(description_path: str, output_path: str):
 
 
     print("Extracting project profile...")
-    max_retries = 3
-    
-    for attempt in range(1, max_retries + 1):
+    try:
+        response_message = call_llm(prompt)
+        response_content = response_message.content
+        
+        # Parse the JSON string
+        data = json.loads(response_content)
+
+        # JSON Schema validation with Pydantic
         try:
-            if attempt > 1:
-                print(f"Retry attempt {attempt}/{max_retries}...")
-            
-            response_message = call_llm(prompt)
-            response_content = response_message.content
-            
-            # Parse the JSON string
-            data = json.loads(response_content)
-
-            # JSON Schema validation with Pydantic
-            try:
-                profile = ProjectProfile(**data)
-                validated_data = profile.model_dump()
-            except ValidationError as ve:
-                print(f"Schema Validation Error (attempt {attempt}/{max_retries}): {ve}")
-                if attempt < max_retries:
-                    continue
-                return None
-
-            with open(output_path, 'w') as f:
-                json.dump(validated_data, f, indent=2)
-                
-            print(f"Profile saved to {output_path}")
-            return validated_data
-            
-        except json.JSONDecodeError as je:
-            print(f"JSON parsing error (attempt {attempt}/{max_retries}): {je}")
-            if attempt < max_retries:
-                continue
+            profile = ProjectProfile(**data)
+            validated_data = profile.model_dump()
+        except ValidationError as ve:
+            print(f"Schema Validation Error: {ve}")
             return None
-        except Exception as e:
-            print(f"Error extracting profile (attempt {attempt}/{max_retries}): {e}")
-            if attempt < max_retries:
-                continue
-            return None
-    
-    return None
+
+        with open(output_path, 'w') as f:
+            json.dump(validated_data, f, indent=2)
+            
+        print(f"Profile saved to {output_path}")
+        return validated_data
+        
+    except Exception as e:
+        print(f"Error extracting profile: {e}")
+        return None
 
 

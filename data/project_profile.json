@@ -1,7 +1,7 @@
 {
   "name": "Food Delivery App",
   "budget_inr_per_month": 50000.0,
-  "description": "Food delivery app for 10,000 users per month.",
+  "description": "Delivers food to users within a 5 km radius.",
   "tech_stack": {
     "backend": "node.js",
     "database": "postgresql",
