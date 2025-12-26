@@ -5,154 +5,198 @@
       "service": "Compute Engine",
       "resource_id": "gce-1234567890",
       "region": "us-central1",
-      "usage_type": "VIRTUAL_MACHINE",
-      "usage_quantity": 2,
+      "usage_type": "INSTANCE_HOURS",
+      "usage_quantity": 240.0,
       "unit": "HOURS",
       "cost_inr": 15000.0,
-      "desc": "Standard E2 instance usage"
+      "desc": "Compute Engine instances running in us-central1 region"
     },
     {
       "month": "2024-07",
       "service": "Cloud Storage",
       "resource_id": "gs://food-delivery-app-bucket",
       "region": "us-central1",
-      "usage_type": "STORAGE",
-      "usage_quantity": 100,
+      "usage_type": "STORAGE_CLASSIC",
+      "usage_quantity": 100.0,
       "unit": "GB",
       "cost_inr": 500.0,
-      "desc": "Standard storage usage"
+      "desc": "Cloud Storage bucket storage in us-central1 region"
     },
     {
       "month": "2024-07",
       "service": "Cloud SQL",
       "resource_id": "sql-1234567890",
       "region": "us-central1",
-      "usage_type": "INSTANCE",
-      "usage_quantity": 1,
+      "usage_type": "DATABASE_HOURS",
+      "usage_quantity": 160.0,
       "unit": "HOURS",
       "cost_inr": 8000.0,
-      "desc": "PostgreSQL instance usage"
+      "desc": "Cloud SQL database running in us-central1 region"
     },
     {
       "month": "2024-07",
       "service": "Cloud Load Balancing",
       "resource_id": "lb-1234567890",
       "region": "us-central1",
-      "usage_type": "INSTANCE",
-      "usage_quantity": 1,
+      "usage_type": "LOAD_BALANCING_HOURS",
+      "usage_quantity": 120.0,
       "unit": "HOURS",
-      "cost_inr": 2000.0,
-      "desc": "HTTP(S) Load Balancing usage"
-    },
-    {
-      "month": "2024-07",
-      "service": "Cloud Monitoring",
-      "resource_id": "monitoring-1234567890",
-      "region": "us-central1",
-      "usage_type": "INSTANCE",
-      "usage_quantity": 1,
-      "unit": "HOURS",
-      "cost_inr": 1000.0,
-      "desc": "Monitoring usage"
+      "cost_inr": 3000.0,
+      "desc": "Cloud Load Balancing hours in us-central1 region"
     },
     {
       "month": "2024-07",
       "service": "Cloud Logging",
-      "resource_id": "logging-1234567890",
+      "resource_id": "log-1234567890",
       "region": "us-central1",
-      "usage_type": "INSTANCE",
-      "usage_quantity": 1,
+      "usage_type": "LOGGING_HOURS",
+      "usage_quantity": 80.0,
       "unit": "HOURS",
-      "cost_inr": 500.0,
-      "desc": "Logging usage"
-    },
-    {
-      "month": "2024-07",
-      "service": "Cloud Datastore",
-      "resource_id": "datastore-1234567890",
-      "region": "us-central1",
-      "usage_type": "READ_OPERATIONS",
-      "usage_quantity": 1000000,
-      "unit": "OPERATIONS",
       "cost_inr": 2000.0,
-      "desc": "Datastore read operations"
+      "desc": "Cloud Logging hours in us-central1 region"
     },
     {
       "month": "2024-07",
-      "service": "Cloud Datastore",
-      "resource_id": "datastore-1234567890",
+      "service": "Cloud Monitoring",
+      "resource_id": "monitor-1234567890",
       "region": "us-central1",
-      "usage_type": "WRITE_OPERATIONS",
-      "usage_quantity": 500000,
-      "unit": "OPERATIONS",
+      "usage_type": "MONITORING_HOURS",
+      "usage_quantity": 40.0,
+      "unit": "HOURS",
       "cost_inr": 1000.0,
-      "desc": "Datastore write operations"
+      "desc": "Cloud Monitoring hours in us-central1 region"
     },
     {
       "month": "2024-07",
-      "service": "Cloud Datastore",
-      "resource_id": "datastore-1234567890",
+      "service": "Cloud Storage",
+      "resource_id": "gs://food-delivery-app-bucket",
       "region": "us-central1",
-      "usage_type": "STORAGE",
-      "usage_quantity": 10,
+      "usage_type": "DOWNLOAD_HOURS",
+      "usage_quantity": 20.0,
+      "unit": "HOURS",
+      "cost_inr": 1000.0,
+      "desc": "Cloud Storage download hours in us-central1 region"
+    },
+    {
+      "month": "2024-07",
+      "service": "Cloud Firestore",
+      "resource_id": "firestore-1234567890",
+      "region": "us-central1",
+      "usage_type": "DOCUMENTS",
+      "usage_quantity": 1000000.0,
+      "unit": "DOCUMENTS",
+      "cost_inr": 5000.0,
+      "desc": "Cloud Firestore documents in us-central1 region"
+    },
+    {
+      "month": "2024-07",
+      "service": "Cloud Functions",
+      "resource_id": "function-1234567890",
+      "region": "us-central1",
+      "usage_type": "FUNCTION_INVOCATIONS",
+      "usage_quantity": 50000.0,
+      "unit": "INVOCATIONS",
+      "cost_inr": 2000.0,
+      "desc": "Cloud Functions invocations in us-central1 region"
+    },
+    {
+      "month": "2024-07",
+      "service": "Cloud Pub/Sub",
+      "resource_id": "pubsub-1234567890",
+      "region": "us-central1",
+      "usage_type": "MESSAGE_PUBLICATIONS",
+      "usage_quantity": 20000.0,
+      "unit": "MESSAGES",
+      "cost_inr": 1000.0,
+      "desc": "Cloud Pub/Sub message publications in us-central1 region"
+    },
+    {
+      "month": "2024-07",
+      "service": "Cloud Storage",
+      "resource_id": "gs://food-delivery-app-bucket",
+      "region": "us-central1",
+      "usage_type": "STORAGE_CLASSIC",
+      "usage_quantity": 50.0,
+      "unit": "GB",
+      "cost_inr": 250.0,
+      "desc": "Cloud Storage bucket storage in us-central1 region"
+    },
+    {
+      "month": "2024-07",
+      "service": "Cloud SQL",
+      "resource_id": "sql-1234567890",
+      "region": "us-central1",
+      "usage_type": "DATABASE_STORAGE",
+      "usage_quantity": 10.0,
       "unit": "GB",
       "cost_inr": 500.0,
-      "desc": "Datastore storage usage"
+      "desc": "Cloud SQL database storage in us-central1 region"
+    },
+    {
+      "month": "2024-07",
+      "service": "Cloud Load Balancing",
+      "resource_id": "lb-1234567890",
+      "region": "us-central1",
+      "usage_type": "LOAD_BALANCING_HOURS",
+      "usage_quantity": 20.0,
+      "unit": "HOURS",
+      "cost_inr": 500.0,
+      "desc": "Cloud Load Balancing hours in us-central1 region"
+    },
+    {
+      "month": "2024-07",
+      "service": "Cloud Logging",
+      "resource_id": "log-1234567890",
+      "region": "us-central1",
+      "usage_type": "LOGGING_HOURS",
+      "usage_quantity": 10.0,
+      "unit": "HOURS",
+      "cost_inr": 250.0,
+      "desc": "Cloud Logging hours in us-central1 region"
+    },
+    {
+      "month": "2024-07",
+      "service": "Cloud Monitoring",
+      "resource_id": "monitor-1234567890",
+      "region": "us-central1",
+      "usage_type": "MONITORING_HOURS",
+      "usage_quantity": 5.0,
+      "unit": "HOURS",
+      "cost_inr": 125.0,
+      "desc": "Cloud Monitoring hours in us-central1 region"
+    },
+    {
+      "month": "2024-07",
+      "service": "Cloud Firestore",
+      "resource_id": "firestore-1234567890",
+      "region": "us-central1",
+      "usage_type": "DOCUMENTS",
+      "usage_quantity": 50000.0,
+      "unit": "DOCUMENTS",
+      "cost_inr": 2500.0,
+      "desc": "Cloud Firestore documents in us-central1 region"
+    },
+    {
+      "month": "2024-07",
+      "service": "Cloud Functions",
+      "resource_id": "function-1234567890",
+      "region": "us-central1",
+      "usage_type": "FUNCTION_INVOCATIONS",
+      "usage_quantity": 10000.0,
+      "unit": "INVOCATIONS",
+      "cost_inr": 500.0,
+      "desc": "Cloud Functions invocations in us-central1 region"
     },
     {
       "month": "2024-07",
       "service": "Cloud Pub/Sub",
       "resource_id": "pubsub-1234567890",
       "region": "us-central1",
-      "usage_type": "PUBLISHED_MESSAGES",
-      "usage_quantity": 10000000,
-      "unit": "MESSAGES",
-      "cost_inr": 1000.0,
-      "desc": "Pub/Sub published messages"
-    },
-    {
-      "month": "2024-07",
-      "service": "Cloud Pub/Sub",
-      "resource_id": "pubsub-1234567890",
-      "region": "us-central1",
-      "usage_type": "SUBSCRIBED_MESSAGES",
-      "usage_quantity": 5000000,
+      "usage_type": "MESSAGE_PUBLICATIONS",
+      "usage_quantity": 10000.0,
       "unit": "MESSAGES",
       "cost_inr": 500.0,
-      "desc": "Pub/Sub subscribed messages"
-    },
-    {
-      "month": "2024-07",
-      "service": "Cloud Storage",
-      "resource_id": "gs://food-delivery-app-bucket",
-      "region": "us-central1",
-      "usage_type": "DOWNLOADS",
-      "usage_quantity": 100000,
-      "unit": "OPERATIONS",
-      "cost_inr": 200.0,
-      "desc": "Standard storage downloads"
-    },
-    {
-      "month": "2024-07",
-      "service": "Cloud Storage",
-      "resource_id": "gs://food-delivery-app-bucket",
-      "region": "us-central1",
-      "usage_type": "UPLOADS",
-      "usage_quantity": 50000,
-      "unit": "OPERATIONS",
-      "cost_inr": 100.0,
-      "desc": "Standard storage uploads"
-    },
-    {
-      "month": "2024-07",
-      "service": "Cloud Storage",
-      "resource_id": "gs://food-delivery-app-bucket",
-      "region": "us-central1",
-      "usage_type": "REQUESTS",
-      "usage_quantity": 1000000,
-      "unit": "OPERATIONS",
-      "cost_inr": 500.0,
-      "desc": "Standard storage requests"
+      "desc": "Cloud Pub/Sub message publications in us-central1 region"
     }
   ]
 }

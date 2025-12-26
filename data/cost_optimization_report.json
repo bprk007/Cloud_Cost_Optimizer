@@ -1,136 +1,181 @@
 {
   "project_name": "Food Delivery App",
   "analysis": {
-    "total_monthly_cost": 34600.0,
+    "total_monthly_cost": 43250.0,
     "budget": 50000.0,
-    "budget_variance": 15300.0,
+    "budget_variance": 2490.0,
     "service_costs": {
       "Compute Engine": 15000.0,
-      "Cloud Storage": 1200.0,
+      "Cloud Storage": 1750.0,
       "Cloud SQL": 8000.0,
-      "Cloud Load Balancing": 2000.0,
-      "Cloud Monitoring": 1000.0,
-      "Cloud Logging": 500.0,
-      "Cloud Datastore": 4500.0,
+      "Cloud Load Balancing": 3500.0,
+      "Cloud Logging": 2250.0,
+      "Cloud Monitoring": 1125.0,
+      "Cloud Firestore": 6250.0,
+      "Cloud Functions": 2500.0,
       "Cloud Pub/Sub": 1500.0
     },
     "high_cost_services": {
       "Compute Engine": 15000.0,
       "Cloud SQL": 8000.0,
-      "Cloud Datastore": 4500.0
+      "Cloud Firestore": 6250.0
     },
-    "is_over_budget": true
+    "is_over_budget": false
   },
   "recommendations": [
     {
-      "title": "Migrate to a more cost-effective Compute Engine instance",
+      "title": "Optimize Compute Engine instances",
       "service": "Compute Engine",
       "current_cost": 15000.0,
       "potential_savings": 3000.0,
-      "recommendation_type": "AWS",
-      "description": "Consider migrating to a more cost-effective Compute Engine instance, such as a preemptible instance.",
+      "recommendation_type": "cost reduction",
+      "description": "Right-size Compute Engine instances to reduce costs",
       "implementation_effort": "medium",
       "risk_level": "low",
       "steps": [
-        "Assess the current instance type and usage",
-        "Choose a more cost-effective instance type",
-        "Migrate the instance to the new type"
-      ],
-      "cloud_providers": [
-        "AWS"
-      ]
-    },
-    {
-      "title": "Optimize Cloud Storage usage",
-      "service": "Cloud Storage",
-      "current_cost": 1200.0,
-      "potential_savings": 600.0,
-      "recommendation_type": "Azure",
-      "description": "Consider using Azure Blob Storage, which offers a more cost-effective storage solution.",
-      "implementation_effort": "low",
-      "risk_level": "low",
-      "steps": [
-        "Assess the current storage usage",
-        "Choose a more cost-effective storage solution",
-        "Migrate the storage to the new solution"
-      ],
-      "cloud_providers": [
-        "Azure"
-      ]
-    },
-    {
-      "title": "Downsize Cloud SQL instance",
-      "service": "Cloud SQL",
-      "current_cost": 8000.0,
-      "potential_savings": 4000.0,
-      "recommendation_type": "GCP",
-      "description": "Consider downsizing the Cloud SQL instance to a smaller size.",
-      "implementation_effort": "medium",
-      "risk_level": "low",
-      "steps": [
-        "Assess the current instance size and usage",
-        "Choose a smaller instance size",
-        "Downsize the instance"
+        "Identify underutilized instances",
+        "Right-size instances to match workload",
+        "Monitor and adjust as needed"
       ],
       "cloud_providers": [
         "GCP"
       ]
     },
     {
-      "title": "Use open-source monitoring and logging tools",
-      "service": "Cloud Monitoring",
-      "current_cost": 1000.0,
+      "title": "Migrate to free-tier Cloud Firestore",
+      "service": "Cloud Firestore",
+      "current_cost": 6250.0,
+      "potential_savings": 6250.0,
+      "recommendation_type": "cost reduction",
+      "description": "Migrate to free-tier Cloud Firestore to eliminate costs",
+      "implementation_effort": "high",
+      "risk_level": "medium",
+      "steps": [
+        "Assess current Firestore usage",
+        "Migrate to free-tier Firestore",
+        "Monitor and adjust as needed"
+      ],
+      "cloud_providers": [
+        "GCP"
+      ]
+    },
+    {
+      "title": "Use open-source PostgreSQL",
+      "service": "database",
+      "current_cost": 8000.0,
+      "potential_savings": 8000.0,
+      "recommendation_type": "cost reduction",
+      "description": "Replace Cloud SQL with open-source PostgreSQL",
+      "implementation_effort": "high",
+      "risk_level": "medium",
+      "steps": [
+        "Assess current database usage",
+        "Migrate to open-source PostgreSQL",
+        "Monitor and adjust as needed"
+      ],
+      "cloud_providers": [
+        "AWS",
+        "Azure",
+        "GCP"
+      ]
+    },
+    {
+      "title": "Optimize Cloud Storage usage",
+      "service": "Cloud Storage",
+      "current_cost": 1750.0,
       "potential_savings": 1000.0,
-      "recommendation_type": "open-source",
-      "description": "Consider using open-source monitoring and logging tools, such as Prometheus and Grafana.",
+      "recommendation_type": "cost reduction",
+      "description": "Optimize Cloud Storage usage to reduce costs",
+      "implementation_effort": "low",
+      "risk_level": "low",
+      "steps": [
+        "Identify underutilized storage",
+        "Optimize storage usage",
+        "Monitor and adjust as needed"
+      ],
+      "cloud_providers": [
+        "GCP"
+      ]
+    },
+    {
+      "title": "Use open-source monitoring tools",
+      "service": "monitoring",
+      "current_cost": 1125.0,
+      "potential_savings": 1125.0,
+      "recommendation_type": "cost reduction",
+      "description": "Replace Cloud Monitoring with open-source monitoring tools",
       "implementation_effort": "high",
       "risk_level": "medium",
       "steps": [
-        "Assess the current monitoring and logging tools",
-        "Choose open-source alternatives",
-        "Migrate to the new tools"
+        "Assess current monitoring usage",
+        "Migrate to open-source monitoring tools",
+        "Monitor and adjust as needed"
       ],
-      "cloud_providers": []
+      "cloud_providers": [
+        "AWS",
+        "Azure",
+        "GCP"
+      ]
     },
     {
-      "title": "Use open-source data storage",
-      "service": "Cloud Datastore",
-      "current_cost": 4500.0,
-      "potential_savings": 4500.0,
-      "recommendation_type": "open-source",
-      "description": "Consider using open-source data storage solutions, such as Apache Cassandra.",
-      "implementation_effort": "high",
-      "risk_level": "medium",
-      "steps": [
-        "Assess the current data storage solution",
-        "Choose an open-source alternative",
-        "Migrate to the new solution"
-      ],
-      "cloud_providers": []
-    },
-    {
-      "title": "Use a more cost-effective messaging service",
-      "service": "Cloud Pub/Sub",
-      "current_cost": 1500.0,
-      "potential_savings": 750.0,
-      "recommendation_type": "AWS",
-      "description": "Consider using a more cost-effective messaging service, such as Amazon SQS.",
+      "title": "Optimize Cloud Functions usage",
+      "service": "Cloud Functions",
+      "current_cost": 2500.0,
+      "potential_savings": 1500.0,
+      "recommendation_type": "cost reduction",
+      "description": "Optimize Cloud Functions usage to reduce costs",
       "implementation_effort": "medium",
       "risk_level": "low",
       "steps": [
-        "Assess the current messaging service",
-        "Choose a more cost-effective alternative",
-        "Migrate to the new service"
+        "Identify underutilized functions",
+        "Optimize function usage",
+        "Monitor and adjust as needed"
       ],
       "cloud_providers": [
-        "AWS"
+        "GCP"
+      ]
+    },
+    {
+      "title": "Use Azure Functions",
+      "service": "Cloud Functions",
+      "current_cost": 2500.0,
+      "potential_savings": 1000.0,
+      "recommendation_type": "cost reduction",
+      "description": "Migrate to Azure Functions to reduce costs",
+      "implementation_effort": "high",
+      "risk_level": "medium",
+      "steps": [
+        "Assess current function usage",
+        "Migrate to Azure Functions",
+        "Monitor and adjust as needed"
+      ],
+      "cloud_providers": [
+        "Azure"
+      ]
+    },
+    {
+      "title": "Optimize Cloud Pub/Sub usage",
+      "service": "Cloud Pub/Sub",
+      "current_cost": 1500.0,
+      "potential_savings": 500.0,
+      "recommendation_type": "cost reduction",
+      "description": "Optimize Cloud Pub/Sub usage to reduce costs",
+      "implementation_effort": "low",
+      "risk_level": "low",
+      "steps": [
+        "Identify underutilized Pub/Sub",
+        "Optimize Pub/Sub usage",
+        "Monitor and adjust as needed"
+      ],
+      "cloud_providers": [
+        "GCP"
       ]
     }
   ],
   "summary": {
-    "total_potential_savings": 15300.0,
-    "savings_percentage": 30.6,
-    "recommendations_count": 6,
+    "total_potential_savings": 24375.0,
+    "savings_percentage": 48.75,
+    "recommendations_count": 8,
     "high_impact_recommendations": 3
   }
 }

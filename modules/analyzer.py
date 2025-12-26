@@ -28,7 +28,7 @@ def analyze_costs(profile_path: str, billing_path: str, output_path: str):
                 "- Provide 6–10 recommendations\n"
                 "- Recommendations must include AWS, Azure, GCP, and open-source/free-tier options\n"
                 "- Some recommendations MUST suggest open-source alternatives\n"
-                "- Include risks, effort, and potential savings\n\n"
+                "- Include risks, effort, and potential savings, budget_variance as difference of total_monthly_cost and budget\n\n"
                 "Output JSON structure:\n"
                 "{\n"
                 '  "project_name": string,\n'
