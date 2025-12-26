@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cloud Cost Optimizer — Recommendations</title>
+    <style>
+      :root {
+        --bg: #0f172a;
+        --panel: #111827;
+        --text: #e5e7eb;
+        --muted: #9ca3af;
+        --accent: #22d3ee;
+        --chip: #1f2937;
+        --border: #374151;
+        --savings: #10b981;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; padding: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+        background: var(--bg); color: var(--text);
+      }
+      header {
+        padding: 24px; border-bottom: 1px solid var(--border);
+        background: linear-gradient(90deg, rgba(34,211,238,0.08), transparent);
+      }
+      .container { max-width: 980px; margin: 0 auto; padding: 24px; }
+      .summary {
+        display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+        margin-top: 12px; margin-bottom: 24px;
+      }
+      .card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+      .card h4 { margin: 0 0 8px; font-size: 14px; color: var(--muted); font-weight: 600; }
+      .card .value { font-size: 18px; font-weight: 600; }
+      .rec-list { display: grid; grid-template-columns: 1fr; gap: 16px; }
+      .rec-card { background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+      .rec-title { margin: 0 0 10px; font-size: 18px; }
+      .rec-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+      .chip { background: var(--chip); border: 1px solid var(--border); color: var(--muted); padding: 4px 8px; border-radius: 999px; font-size: 12px; }
+      .chip.savings { color: var(--savings); border-color: rgba(16,185,129,0.35); }
+      .rec-desc { margin: 0 0 10px; color: var(--muted); }
+      .rec-providers strong { color: var(--text); }
+      footer { text-align: center; color: var(--muted); padding: 28px; border-top: 1px solid var(--border); margin-top: 24px; }
+      @media (max-width: 720px) { .summary { grid-template-columns: 1fr; } }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h2 style="margin:0;">Cloud Cost Optimizer — Recommendations</h2>
+        <div style="color: var(--muted);">Project: Food Delivery App</div>
+      </div>
+    </header>
+    <main class="container">
+      <section class="summary">
+        <div class="card">
+          <h4>Total Monthly Cost</h4>
+          <div class="value">34600.0 INR</div>
+        </div>
+        <div class="card">
+          <h4>Budget</h4>
+          <div class="value">50000.0 INR</div>
+        </div>
+        <div class="card">
+          <h4>Budget Variance</h4>
+          <div class="value">15300.0 INR</div>
+        </div>
+      </section>
+      <section>
+        <h3 style="margin:0 0 12px;">Top Recommendations</h3>
+        <div class="rec-list">
+        <article class="rec-card">
+          <h3 class="rec-title">Migrate to a more cost-effective Compute Engine instance</h3>
+          <div class="rec-meta">
+            <span class="chip">Service: Compute Engine</span>
+            <span class="chip">Type: AWS</span>
+            <span class="chip savings">Potential Savings: 3000.0 INR</span>
+          </div>
+          <p class="rec-desc">Consider migrating to a more cost-effective Compute Engine instance, such as a preemptible instance.</p>
+          <div class="rec-providers"><strong>Providers:</strong> AWS</div>
+        </article>
+        
+
+        <article class="rec-card">
+          <h3 class="rec-title">Optimize Cloud Storage usage</h3>
+          <div class="rec-meta">
+            <span class="chip">Service: Cloud Storage</span>
+            <span class="chip">Type: Azure</span>
+            <span class="chip savings">Potential Savings: 600.0 INR</span>
+          </div>
+          <p class="rec-desc">Consider using Azure Blob Storage, which offers a more cost-effective storage solution.</p>
+          <div class="rec-providers"><strong>Providers:</strong> Azure</div>
+        </article>
+        
+
+        <article class="rec-card">
+          <h3 class="rec-title">Downsize Cloud SQL instance</h3>
+          <div class="rec-meta">
+            <span class="chip">Service: Cloud SQL</span>
+            <span class="chip">Type: GCP</span>
+            <span class="chip savings">Potential Savings: 4000.0 INR</span>
+          </div>
+          <p class="rec-desc">Consider downsizing the Cloud SQL instance to a smaller size.</p>
+          <div class="rec-providers"><strong>Providers:</strong> GCP</div>
+        </article>
+        
+
+        <article class="rec-card">
+          <h3 class="rec-title">Use open-source monitoring and logging tools</h3>
+          <div class="rec-meta">
+            <span class="chip">Service: Cloud Monitoring</span>
+            <span class="chip">Type: open-source</span>
+            <span class="chip savings">Potential Savings: 1000.0 INR</span>
+          </div>
+          <p class="rec-desc">Consider using open-source monitoring and logging tools, such as Prometheus and Grafana.</p>
+          <div class="rec-providers"><strong>Providers:</strong> —</div>
+        </article>
+        
+
+        <article class="rec-card">
+          <h3 class="rec-title">Use open-source data storage</h3>
+          <div class="rec-meta">
+            <span class="chip">Service: Cloud Datastore</span>
+            <span class="chip">Type: open-source</span>
+            <span class="chip savings">Potential Savings: 4500.0 INR</span>
+          </div>
+          <p class="rec-desc">Consider using open-source data storage solutions, such as Apache Cassandra.</p>
+          <div class="rec-providers"><strong>Providers:</strong> —</div>
+        </article>
+        
+
+        <article class="rec-card">
+          <h3 class="rec-title">Use a more cost-effective messaging service</h3>
+          <div class="rec-meta">
+            <span class="chip">Service: Cloud Pub/Sub</span>
+            <span class="chip">Type: AWS</span>
+            <span class="chip savings">Potential Savings: 750.0 INR</span>
+          </div>
+          <p class="rec-desc">Consider using a more cost-effective messaging service, such as Amazon SQS.</p>
+          <div class="rec-providers"><strong>Providers:</strong> AWS</div>
+        </article>
+        </div>
+      </section>
+    </main>
+    <footer>Generated by Cloud Cost Optimizer</footer>
+  </body>
+</html>
